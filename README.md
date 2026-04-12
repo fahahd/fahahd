@@ -68,7 +68,7 @@ Linux (Ubuntu, Kali) | Windows Server | GNS3
 
 ![Fahad's GitHub Stats](https://github-readme-stats.vercel.app/api?username=fahahd&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=00d4aa&icon_color=00d4aa)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fahahd&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=00d4aa)
+![GitHub Streak](https://streak-stats.demolab.com?user=fahahd&theme=dark&hide_border=true&background=0d1117&ring=00d4aa&fire=00d4aa&currStreakLabel=00d4aa)
 
 </div>
 
