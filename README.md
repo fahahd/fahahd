@@ -12,7 +12,7 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 - 🎓 Final-year **BS Computer Science** student at **SZABIST University, Karachi**
 - 🔐 Specializing in **Network Security**, **SOC Operations**, and **Threat Detection**
